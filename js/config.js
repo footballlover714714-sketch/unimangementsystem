@@ -24,7 +24,7 @@ const API_CONFIG = {
     }
 
     // 3. Direct AWS EC2 IP fallback
-    return 'http://16.179.136.13/api';
+    return 'http://16.178.176.129/api';
   },
 
   setCustomApiUrl(url) {
